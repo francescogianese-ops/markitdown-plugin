@@ -1,0 +1,8 @@
+{
+  "name": "markitdown-plugin",
+  "version": "0.1.0",
+  "description": "Plugin Claude per convertire documenti (PDF, DOCX, XLSX, PPTX, HTML) in Markdown tramite MarkItDown MCP.",
+  "author": {
+    "name": "franc"
+  }
+}
